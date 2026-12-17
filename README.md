@@ -1,5 +1,8 @@
 # S02 Lab 2.2 — SriFarm produce price calculator (starter)
 
+**ผู้จัดทำ:** นางสาว อภิญา ไบลากวน  
+**รหัสนักศึกษา:** 167404910026
+
 โปรแกรม Dart แบบ command line (ไม่ใช้ Flutter) โหลดข้อมูลผลผลิตจาก `data/products.json`
 แล้วกรอง เรียง และคิดราคา (ราคาปกติ/ราคาสมาชิก) เป็นสตางค์
 
